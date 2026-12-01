@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BLE Radar 隐私政策</title>
+<style>
+:root{
+  --bg:#ffffff; --text:#1a1a1a; --muted:#5f6368; --line:#e3e3e3;
+  --card:#f7f8fa; --accent:#185fa5; --accent-soft:#e6f1fb;
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#16181d; --text:#e8eaed; --muted:#9aa0a6; --line:#3a3d44;
+    --card:#202329; --accent:#8ab6f0; --accent-soft:#1c2b3d;
+  }
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;
+  background:var(--bg);color:var(--text);line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+.wrap{max-width:720px;margin:0 auto;padding:32px 20px 64px}
+header{text-align:center;padding:24px 0 28px;border-bottom:1px solid var(--line);margin-bottom:28px}
+header h1{font-size:24px;font-weight:600;letter-spacing:.5px}
+header .app{font-size:13px;color:var(--muted);margin-top:8px}
+header .date{font-size:12px;color:var(--muted);margin-top:4px}
+h2{font-size:16px;font-weight:600;margin:28px 0 10px;padding-left:10px;border-left:3px solid var(--accent)}
+p,li{font-size:14px;color:var(--text);margin:8px 0}
+ul{padding-left:20px}
+li{margin:6px 0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 16px;margin:12px 0}
+.card .k{font-size:13px;font-weight:600;color:var(--accent);display:block;margin-bottom:2px}
+.card .v{font-size:13px;color:var(--muted)}
+.hl{background:var(--accent-soft);color:var(--text);border-radius:6px;padding:2px 6px}
+table{width:100%;border-collapse:collapse;margin:12px 0;font-size:13px}
+th,td{border:1px solid var(--line);padding:8px 10px;text-align:left}
+th{background:var(--card);font-weight:600}
+footer{margin-top:40px;padding-top:18px;border-top:1px solid var(--line);font-size:12px;color:var(--muted);text-align:center}
+.beian{font-size:12px;color:var(--muted);text-align:center;margin-top:10px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>隐私政策</h1>
+    <div class="app">BLE Radar（蓝牙信号雷达）</div>
+    <div class="date">更新日期：2026 年 12 月 1 日 · 生效日期：2026 年 12 月 1 日</div>
+  </header>
+
+  <p>BLE Radar 是一款用于扫描周边蓝牙低功耗（BLE）广播设备、并以列表和雷达视图展示其信号强度与大致方位的工具。我们深知隐私的重要性，特此说明本应用的数据处理方式。</p>
+
+  <div class="card">
+    <span class="k">一句话总结</span>
+    <span class="v">本应用不收集、不上传、不存储任何个人信息。无需注册登录，不含广告、统计或推送 SDK，不连接任何服务器。</span>
+  </div>
+
+  <h2>一、我们收集哪些信息</h2>
+  <p><span class="hl">我们不收集任何个人信息。</span>应用完全在本地运行，不含广告 SDK、统计分析 SDK 或推送服务，不会将任何数据发送到网络。应用未申请网络（INTERNET）权限，不具备联网能力。</p>
+
+  <h2>二、权限说明</h2>
+  <table>
+    <tr><th>权限</th><th>用途</th><th>是否采集位置</th></tr>
+    <tr><td>蓝牙扫描 / 连接</td><td>发现周边 BLE 广播设备，读取广播名称与信号强度（RSSI）</td><td>否</td></tr>
+    <tr><td>精确位置</td><td>Android 11 及以下系统要求扫描 BLE 时必须声明</td><td><span class="hl">否</span></td></tr>
+    <tr><td>粗略位置</td><td>系统要求与精确位置成对声明</td><td><span class="hl">否</span></td></tr>
+  </table>
+  <p>位置权限仅用于满足系统的蓝牙扫描前置条件。<span class="hl">本应用不获取、不记录、不上传您的地理位置。</span>扫描到的设备信息（MAC 地址、信号强度）仅在您的设备内存中用于展示，不会上传。</p>
+  <p>权限申请时机：仅在您主动点击「扫描」按钮时申请，不会在应用启动时提前申请。</p>
+
+  <h2>三、本地数据</h2>
+  <p>应用会在本机保存两类数据：</p>
+  <ul>
+    <li><strong>扫描结果</strong>：仅存于运行内存，退出应用即清除。</li>
+    <li><strong>诊断日志</strong>：保存在应用私有目录，用于排查问题。您可通过应用内菜单将其保存到手机下载目录、通过系统分享导出，或随时清除。我们无法访问这些数据。</li>
+  </ul>
+
+  <h2>四、第三方共享</h2>
+  <p>无。我们不与任何第三方共享您的任何数据。应用未集成任何会收集用户信息的第三方 SDK。</p>
+
+  <h2>五、儿童隐私</h2>
+  <p>本应用面向一般工具用户，不会有意收集 13 岁以下儿童的个人信息。</p>
+
+  <h2>六、政策更新</h2>
+  <p>若本政策有变更，我们将在本页面更新并修订顶部的更新日期。建议您定期查看。</p>
+
+  <h2>七、联系我们</h2>
+  <p>如对本隐私政策有任何疑问，请通过应用商店的开发者联系方式与我们联系。</p>
+
+  <div class="beian">[此处填写 ICP 备案号 / 公安备案号，国内商店审核要求公示]</div>
+
+  <footer>
+    <p>© 2026 BLE Radar. 保留所有权利。</p>
+  </footer>
+</div>
+</body>
+</html>
